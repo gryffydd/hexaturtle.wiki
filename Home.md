@@ -1,8 +1,14 @@
 # Welcome to the hexaturtle wiki!
 
+# Documentation and Notes
+
+https://gryffydd.github.io/hexaturtle/index.html - Navigating a Sphere
+
+https://medium.com/serverlessguru/build-a-live-updating-app-with-aws-appsync-subscriptions-7c59cc97b9de
+
 # Responsibilities
 
-# Server
+## Server
 Know the world
 
 Know the position and orientation of the players
@@ -17,7 +23,7 @@ List the transitions of the players for each move
 
 Provide valid move options for each player
 
-# Client
+## Client
 
 Receive a picture of the world, furniture, and location of other players
 
@@ -47,3 +53,5 @@ Start when all players ready and host starts game
 
 
 ## Build Client
+
+TODO
